@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu — Eyri Restaurant, North Iceland</title>
+<meta name="description" content="Seasonal menus at Eyri Restaurant, Hjalteyri. Local Icelandic ingredients, fresh fish, Icelandic lamb, smoked specialties and creative vegan options.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://eyrirestaurant.is/Menu">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Menu — Eyri Restaurant, North Iceland">
+<meta property="og:description" content="Seasonal menus at Eyri Restaurant, Hjalteyri. Local Icelandic ingredients, fresh fish, Icelandic lamb, smoked specialties and creative vegan options.">
+<meta property="og:url" content="https://eyrirestaurant.is/Menu">
+<meta property="og:image" content="https://eyrirestaurant.is/photos/eyri-menu-1.jpg">
+<meta property="og:site_name" content="Eyri Restaurant">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Menu — Eyri Restaurant, North Iceland">
+<meta name="twitter:description" content="Seasonal menus at Eyri Restaurant, Hjalteyri. Local Icelandic ingredients, fresh fish, Icelandic lamb, smoked specialties and creative vegan options.">
+<meta name="twitter:image" content="https://eyrirestaurant.is/photos/eyri-menu-1.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Poppins:wght@300;400;500;600&display=swap">
+<style>
+:root{--linen:#fff6e3;--sand:#f5ede0;--dune:#ccc5b6;--haze:#999488;--stone:#66625b;--midnight:#2d1f0a;--abyss:#1a1208;--lagoon:#3d7a5e;--terracotta:#97684b;--saffron:#f6c138;--saffron-deep:#97684b;--aurora:#7cc4a2}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;background:var(--linen);color:var(--midnight);line-height:1.65;font-size:16px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.1;text-wrap:balance;font-weight:400}
+h2{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:600}
+h3{font-size:1.3rem;font-weight:500}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+@media(min-width:768px){.container{padding:0 40px}}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 28px;border-radius:6px;font-size:15px;font-weight:500;cursor:pointer;transition:opacity .15s;border:1px solid transparent;white-space:nowrap;text-decoration:none;font-family:'Poppins',system-ui,sans-serif}
+.btn-accent{background:var(--terracotta);color:var(--linen)}.btn-accent:hover{opacity:.87}
+.btn-ghost-light{background:transparent;border-color:rgba(247,242,234,.5);color:var(--linen)}.btn-ghost-light:hover{background:rgba(247,242,234,.12)}
+
+/* HEADER */
+header{background:var(--linen);border-bottom:1px solid var(--dune);position:sticky;top:0;z-index:50}
+.header-inner{display:flex;align-items:center;justify-content:center;gap:28px;padding:0 20px;max-width:1320px;margin:0 auto;min-height:72px}
+@media(min-width:768px){.header-inner{padding:0 32px;min-height:80px}}
+.brand-block{display:flex;flex-direction:column;text-decoration:none;padding:6px 0;flex-shrink:0}
+.brand-name{font-family:'Fraunces',Georgia,serif;font-size:28px;font-weight:400;color:var(--midnight);letter-spacing:-.01em;line-height:1}
+.brand-tagline{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--saffron-deep);margin-top:4px}
+nav{display:none;align-items:center;gap:22px;margin-left:auto}
+@media(min-width:1024px){nav{display:flex}}
+nav a{font-size:14px;color:var(--stone);transition:color .15s}
+nav a:hover,nav a.active{color:var(--midnight)}
+.header-edge-link{font-size:12px;letter-spacing:.06em;color:var(--haze);border:1px solid var(--dune);border-radius:4px;padding:6px 12px;transition:border-color .15s,color .15s}
+.header-edge-link:hover{color:var(--midnight);border-color:var(--stone)}
+.header-socials{display:flex;align-items:center;gap:12px;margin-left:4px}
+.header-socials a{display:flex;align-items:center;color:var(--stone);transition:color .15s}
+.header-socials a:hover{color:var(--midnight)}
+.mobile-menu-btn{display:flex;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;margin-left:auto}
+.mobile-menu-btn span{display:block;width:22px;height:1px;background:var(--midnight)}
+@media(min-width:1024px){.mobile-menu-btn{display:none}}
+.mobile-nav{display:none;flex-direction:column;background:var(--linen);border-top:1px solid var(--dune);padding:20px}
+.mobile-nav.open{display:flex}
+.mobile-nav a{padding:12px 0;font-size:16px;color:var(--midnight);border-bottom:1px solid var(--dune)}
+.mobile-nav a:last-child{border:none}
+.mobile-nav a:hover{color:var(--lagoon)}
+
+/* PAGE HERO CAROUSEL */
+.page-hero{position:relative;height:400px;overflow:hidden}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity .9s ease}
+.hero-slide.active{opacity:1}
+.hero-slide img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.page-hero-shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(14,26,43,.2) 0%,rgba(14,26,43,.65) 100%);z-index:1}
+.page-hero-content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 20px;z-index:5}
+.page-hero-label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--saffron);margin-bottom:12px}
+.page-hero-title{font-family:'Fraunces',Georgia,serif;font-size:clamp(2.4rem,6vw,3.6rem);font-weight:600;color:var(--linen);line-height:1;letter-spacing:-.01em}
+.hero-dots{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:7px;z-index:5}
+.hero-dot{width:6px;height:6px;border-radius:50%;background:rgba(247,242,234,.4);border:none;cursor:pointer;padding:0;transition:background .2s}
+.hero-dot.active{background:var(--saffron)}
+
+/* MENU */
+.section-label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--terracotta);margin-bottom:14px;display:block}
+.menu-section-page{background:var(--abyss);padding:88px 0;color:var(--linen)}
+.menu-intro-text{max-width:60ch;color:rgba(247,242,234,.75);line-height:1.75;font-style:italic;margin-top:16px}
+.menu-grid{display:grid;gap:32px;margin-top:48px}
+@media(min-width:600px){.menu-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.menu-grid{grid-template-columns:1fr 1fr 1fr}}
+.menu-card{background:rgba(247,242,234,.05);border:1px solid rgba(220,207,188,.1);border-radius:8px;padding:28px}
+.menu-card h3{font-size:.95rem;letter-spacing:.1em;text-transform:uppercase;color:var(--saffron);margin-bottom:16px;font-family:'Poppins',system-ui,sans-serif;font-weight:600}
+.menu-card ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.menu-card ul li{font-size:15px;color:rgba(247,242,234,.82);padding-left:18px;position:relative;line-height:1.5}
+.menu-card ul li::before{content:'—';position:absolute;left:0;color:var(--saffron);opacity:.6}
+.menu-price-block{margin-top:48px;padding:32px;background:rgba(247,242,234,.05);border-radius:8px;border:1px solid rgba(220,207,188,.1);text-align:center}
+.menu-price-block strong{font-family:'Fraunces',Georgia,serif;font-size:1.4rem;color:var(--linen);display:block;margin-bottom:8px}
+.menu-price-block p{color:rgba(247,242,234,.7);font-size:14px;line-height:1.6;max-width:50ch;margin:0 auto}
+.wine-section{background:var(--midnight);padding:72px 0;color:var(--linen)}
+.wine-section h2{color:var(--linen);margin-bottom:16px}
+.wine-text{color:rgba(247,242,234,.75);line-height:1.75;max-width:60ch}
+.book-band{background:var(--sand);padding:72px 0;text-align:center;border-top:1px solid var(--dune)}
+.book-band h2{margin-bottom:12px}
+.book-band p{color:var(--stone);margin-bottom:28px;font-size:15px;max-width:46ch;margin-left:auto;margin-right:auto}
+
+/* FOOTER */
+footer{background:var(--abyss);color:var(--linen);padding:64px 0 48px;font-size:14px;border-top:1px solid rgba(220,207,188,.08)}
+.footer-inner{display:grid;gap:48px;max-width:1320px;margin:0 auto;padding:0 20px}
+@media(min-width:768px){.footer-inner{grid-template-columns:1fr 1fr 1fr;align-items:start;padding:0 32px}}
+.footer-brand{font-family:'Fraunces',Georgia,serif;font-size:28px;font-weight:600;letter-spacing:-.02em}
+.footer-brand-tag{font-size:11px;letter-spacing:.14em;color:var(--saffron);margin-top:4px}
+.footer-muted{color:var(--haze);margin-top:20px;max-width:52ch;line-height:1.7;font-size:13px}
+.footer-copy{margin-top:20px;color:var(--haze);font-size:12px}
+.footer-socials{display:flex;gap:16px;margin-top:20px}
+.footer-socials a{color:var(--haze);transition:color .15s}
+.footer-socials a:hover{color:var(--linen)}
+.footer-contact{display:flex;flex-direction:column;gap:14px}
+.footer-contact-item label{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--haze);margin-bottom:3px}
+.footer-contact-item span{font-size:15px;color:var(--linen)}
+
+.food-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.food-gallery-item{aspect-ratio:1;overflow:hidden}
+.food-gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.food-gallery-item:hover img{transform:scale(1.05)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="Eyri.html" class="brand-block">
+      <div class="brand-name">Eyri</div>
+      <div class="brand-tagline">Hjalteyri · North Iceland</div>
+    </a>
+    <nav>
+      <a href="Eyri.html">Home</a>
+      <a href="Eyri-Menu.html" class="active">Menu</a>
+      <a href="Eyri-Location.html">Location</a>
+      <a href="Eyri-Events.html">Events</a>
+      <a href="Eyri-Book.html" class="btn btn-accent" style="font-size:14px;padding:9px 20px">Book a table</a>
+      <a href="https://edgeofthearctic.travel" class="header-edge-link">Travel</a>
+      <div class="header-socials">
+        <a href="https://www.facebook.com/EyriRestaurant" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/eyri_hjalteyri/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4c0 3.2-2.6 5.8-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2zm-.2 2C5.61 4 4 5.61 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8c1.99 0 3.6-1.61 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10A5 5 0 0112 7zm0 2a3 3 0 100 6 3 3 0 000-6z"/></svg>
+        </a>
+      </div>
+    </nav>
+    <button class="mobile-menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav">
+    <a href="Eyri.html" onclick="closeMobileNav()">Home</a>
+    <a href="Eyri-Menu.html" onclick="closeMobileNav()">Menu</a>
+    <a href="Eyri-Location.html" onclick="closeMobileNav()">Location</a>
+    <a href="Eyri-Events.html" onclick="closeMobileNav()">Events</a>
+    <a href="https://www.dineout.is/eyri" target="_blank" rel="noopener" onclick="closeMobileNav()">Book a table</a>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="hero-slide active"><img src="photos/eyri-menu-3.jpg" alt="Steak at Eyri" loading="eager"></div>
+  <div class="hero-slide"><img src="photos/eyri-menu-4.jpg" alt="Eyri Restaurant dish" loading="lazy"></div>
+  <div class="hero-slide"><img src="photos/eyri-menu-2.jpg" alt="Wine at Eyri" loading="lazy"></div>
+  <div class="hero-slide"><img src="photos/DSCF7799.avif" alt="Eyri Restaurant food" loading="lazy"></div>
+  <div class="hero-slide"><img src="photos/DSCF7694-food.jpg" alt="Eyri Restaurant food" loading="lazy"></div>
+  <div class="hero-slide"><img src="photos/eyri-menu-1.jpg" alt="Eyri kitchen" loading="lazy"></div>
+  <div class="page-hero-shade"></div>
+  <div class="page-hero-content">
+    <span class="page-hero-label">What we cook</span>
+    <h1 class="page-hero-title">The Menu</h1>
+  </div>
+  <div class="hero-dots" id="hero-dots"></div>
+</section>
+
+<section class="menu-section-page">
+  <div class="container">
+    <!-- ═══ THIS WEEK'S SPECIALS — update weekly ═══ -->
+    <div style="background:rgba(246,193,56,.08);border:1px solid rgba(246,193,56,.25);border-radius:8px;padding:28px 28px 24px;margin-bottom:52px">
+      <span style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--saffron);display:block;margin-bottom:14px">This week</span>
+      <h2 style="color:var(--linen);font-size:clamp(1.3rem,3vw,1.8rem);margin-bottom:20px">This week's specials</h2>
+      <div style="display:grid;gap:12px">
+        <div style="display:flex;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:1px solid rgba(220,207,188,.12);font-size:15px;color:rgba(247,242,234,.85)">
+          <span>Starter: Smoked cod cheeks, dill cream, rye crisp</span>
+          <span style="color:var(--saffron);white-space:nowrap;font-weight:500">2,900 ISK</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:1px solid rgba(220,207,188,.12);font-size:15px;color:rgba(247,242,234,.85)">
+          <span>Main: Pan-fried Arctic char, roasted root vegetables, brown butter</span>
+          <span style="color:var(--saffron);white-space:nowrap;font-weight:500">5,900 ISK</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;gap:16px;font-size:15px;color:rgba(247,242,234,.85)">
+          <span>Dessert: Skyr panna cotta, crowberry compote</span>
+          <span style="color:var(--saffron);white-space:nowrap;font-weight:500">2,200 ISK</span>
+        </div>
+      </div>
+      <p style="margin-top:16px;font-size:13px;color:rgba(247,242,234,.4)">Specials change weekly. Ask your server for today's selection.</p>
+    </div>
+    <!-- ═══ END SPECIALS ═══ -->
+
+    <span class="menu-label" style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--saffron);margin-bottom:14px;display:block">Seasonal kitchen</span>
+    <h2 style="color:var(--linen)">Local ingredients.<br>Cooked simply. Served well.</h2>
+    <p class="menu-intro-text">Our menu changes regularly with the seasons, reflecting the best ingredients available throughout the year. We focus on local meat and fish, smoked in-house, alongside creative vegan dishes. Everything is made fresh on the day.</p>
+
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>Starters</h3>
+        <ul>
+          <li>Smoked Cod Cheeks</li>
+          <li>Scallops</li>
+          <li>Reindeer</li>
+          <li>Vegan soup (always on)</li>
+          <li>Special smoked fish</li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3>Main Courses</h3>
+        <ul>
+          <li>Fresh fish and seafood from Icelandic waters</li>
+          <li>Icelandic lamb and beef from local farms</li>
+          <li>House-smoked fish, vegetables and meats</li>
+          <li>Lapland specialties: reindeer and moose</li>
+          <li>Creative vegan options</li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3>Desserts</h3>
+        <ul>
+          <li>Homemade desserts, changing with the season</li>
+          <li>Made in-house using local ingredients</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="menu-price-block">
+      <strong>Three-course menu from 8,900 ISK per person</strong>
+      <p>All dishes are made fresh on the day. We always list what is current on arrival. Dietary requirements accommodated, please let us know when booking.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wine-section">
+  <div class="container">
+    <span class="section-label" style="color:var(--saffron)">Drinks</span>
+    <h2>Wine &amp; drinks</h2>
+    <p class="wine-text">Our wine list features a wide selection from regions around the Mediterranean. We also offer a curated wine pairing for those who would like each course matched. Soft drinks, Icelandic water and locally brewed beverages available throughout.</p>
+    <p class="wine-text" style="margin-top:16px">For large groups and private events, speak to us about a bespoke drinks package.</p>
+  </div>
+</section>
+
+<section class="food-gallery">
+  <div class="food-gallery-item">
+    <img src="photos/eyri-menu-3.jpg" alt="Steak at Eyri Restaurant" loading="lazy">
+  </div>
+  <div class="food-gallery-item">
+    <img src="photos/eyri-menu-4.jpg" alt="Eyri Restaurant dish" loading="lazy">
+  </div>
+  <div class="food-gallery-item">
+    <img src="photos/eyri-menu-2.jpg" alt="Wine at Eyri" loading="lazy" style="object-position:center 80%">
+  </div>
+  <div class="food-gallery-item">
+    <img src="photos/DSCF7799.avif" alt="Eyri Restaurant food" loading="lazy">
+  </div>
+  <div class="food-gallery-item">
+    <img src="photos/DSCF7694-food.jpg" alt="Eyri Restaurant food" loading="lazy">
+  </div>
+  <div class="food-gallery-item">
+    <img src="photos/eyri-menu-1.jpg" alt="Eyri kitchen" loading="lazy">
+  </div>
+</section>
+
+<section class="book-band">
+  <div class="container">
+    <h2>Ready to visit?</h2>
+    <p>We recommend booking in advance, especially on weekends and during the northern lights season.</p>
+    <a href="https://www.dineout.is/eyri" target="_blank" rel="noopener" class="btn btn-accent">Book a table on Dineout</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Eyri</div>
+      <div class="footer-brand-tag">Hjalteyri · North Iceland</div>
+      <p class="footer-muted">A hidden gem on Eyjafjörður. Local ingredients, Icelandic cuisine and creative vegan dishes. 20 minutes from Akureyri.</p>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/EyriRestaurant" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/eyri_hjalteyri/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4c0 3.2-2.6 5.8-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2zm-.2 2C5.61 4 4 5.61 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8c1.99 0 3.6-1.61 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10A5 5 0 0112 7zm0 2a3 3 0 100 6 3 3 0 000-6z"/></svg>
+        </a>
+      </div>
+      <p class="footer-copy">Part of the Edge of the Arctic family. &copy; 2026 Eyri Restaurant.</p>
+    </div>
+    <div>
+      <div class="footer-contact">
+        <div class="footer-contact-item">
+          <label>Phone</label>
+          <span><a href="tel:+3548889604" style="color:var(--linen)">+354 888 9604</a></span>
+        </div>
+        <div class="footer-contact-item">
+          <label>Email</label>
+          <span><a href="mailto:knaveitingar@gmail.com" style="color:var(--linen)">knaveitingar@gmail.com</a></span>
+        </div>
+        <div class="footer-contact-item">
+          <label>Address</label>
+          <span>Hjalteyrarvegur<br>604 Hjalteyri, Iceland</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="footer-contact">
+        <div class="footer-contact-item">
+          <label>Opening hours</label>
+          <span>Tuesday – Sunday: 17:00 – 21:30</span>
+          <span style="font-size:14px;color:var(--haze);display:block;margin-top:4px">Monday: Closed</span>
+        </div>
+      </div>
+      <div style="margin-top:28px">
+        <a href="https://www.dineout.is/eyri" target="_blank" rel="noopener" class="btn btn-accent" style="font-size:14px">Book a table</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Hero carousel
+(function(){
+  const slides = document.querySelectorAll('.hero-slide');
+  const dotsWrap = document.getElementById('hero-dots');
+  let cur = 0, timer;
+  slides.forEach((_,i) => {
+    const d = document.createElement('button');
+    d.className = 'hero-dot' + (i===0?' active':'');
+    d.setAttribute('aria-label','Slide '+(i+1));
+    d.addEventListener('click',()=>{ go(i); restart(); });
+    dotsWrap.appendChild(d);
+  });
+  function go(n){
+    slides[cur].classList.remove('active');
+    dotsWrap.children[cur].classList.remove('active');
+    cur = (n + slides.length) % slides.length;
+    slides[cur].classList.add('active');
+    dotsWrap.children[cur].classList.add('active');
+  }
+  function restart(){ clearInterval(timer); timer = setInterval(()=>go(cur+1), 4000); }
+  restart();
+})();
+
+document.getElementById('menu-btn').addEventListener('click', function() {
+  const nav = document.getElementById('mobile-nav');
+  const open = nav.classList.toggle('open');
+  this.setAttribute('aria-expanded', open);
+});
+function closeMobileNav() {
+  document.getElementById('mobile-nav').classList.remove('open');
+  document.getElementById('menu-btn').setAttribute('aria-expanded', false);
+}
+</script>
+</body>
+</html>
